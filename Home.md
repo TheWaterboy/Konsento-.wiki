@@ -35,7 +35,8 @@ About Konsento
 
 Konsento  is a new type of think tank (smart social network) about the internet of value “participative economy” that is open to all stakeholders all over the world.
 Our mission is to create richness and share the pursuit of happiness,  by sharing a universal consensus we will provide a global platform (information,communication,education,planification,organisation) where multi stakeholders (researchers, thinkers and builders) could collaborate and participate on solution for pushing the world forward.
-Author Bruno Cecchini
+
+Author Bruno Cecchini  
 
 
 https://www.georgesoros.com/2014/01/13/fallibility-reflexivity-and-the-human-uncertainty-principle-2/
